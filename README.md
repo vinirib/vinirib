@@ -66,12 +66,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **thedotmack/claude-mem** [#6580](https://github.com/thedotmack/claude-mem/pull/6580) fix(agent-cost-report): count sessions that worked in the window, not only ones that started in it
 - 🟢 **thedotmack/claude-mem** [#6567](https://github.com/thedotmack/claude-mem/pull/6567) fix(sqlite): share a turn's discovery tokens across the observations it stored (#6566)
 - 🟣 **floci-io/floci** [#9648](https://github.com/floci-io/floci/pull/9648) fix(cloudformation): apply StreamEncryption on AWS::Kinesis::Stream
 - 🟣 **erosb/json-sKema** [#237](https://github.com/erosb/json-sKema/pull/237) fix: keep equal failures from different instance locations apart
 - 🟢 **swagger-api/swagger-core** [#5373](https://github.com/swagger-api/swagger-core/pull/5373) fix: exclude OpenApiServlet from CDI bean discovery on 2.x
 - 🟣 **genspark-ai/genoffice** [#2893](https://github.com/genspark-ai/genoffice/pull/2893) fix(sheets): bump xlsx-engine crates past RUSTSEC advisories
-- 🟢 **jboss-logging/jboss-logmanager** [#602](https://github.com/jboss-logging/jboss-logmanager/pull/602) Allow JSON values without a key inside an array
 <!-- OSS-PRS:END -->
 
 ---
