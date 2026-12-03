@@ -51,7 +51,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[swagger-core](https://github.com/swagger-api/swagger-core)** | Generates OpenAPI definitions from Java and Jakarta REST code | CDI bean discovery fix for OpenApiServlet. 1 PR merged |
 | **[floci](https://github.com/floci-io/floci)** | Free, fast local AWS emulator | CloudFront custom origin and Cognito CloudFormation MFA fixes. 5 PRs merged |
 | **[clauditor](https://github.com/IyadhKhalfallah/clauditor)** | Session and quota tool for Claude Code | Memory crash fix at session start, CI security audit fix |
-| **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory for coding agents | Folder CLAUDE.md, search date bound and Chroma re-embed fixes. 7 PRs merged |
+| **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory for coding agents | Folder CLAUDE.md, search date bound and Chroma re-embed fixes. 8 PRs merged |
 | **[openapi-generator](https://github.com/OpenAPITools/openapi-generator)** | Generates clients and servers from OpenAPI specs | Java/Spring generator fixes. 1 PR merged |
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
@@ -67,7 +67,7 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **thedotmack/claude-mem** [#6714](https://github.com/thedotmack/claude-mem/pull/6714) fix(npx-cli): keep a pre-set CLAUDE_CODE_DISABLE_AUTO_MEMORY when uninstalling (#6710)
+- 🟣 **thedotmack/claude-mem** [#6714](https://github.com/thedotmack/claude-mem/pull/6714) fix(npx-cli): keep a pre-set CLAUDE_CODE_DISABLE_AUTO_MEMORY when uninstalling (#6710)
 - 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
 - 🟣 **thedotmack/claude-mem** [#6584](https://github.com/thedotmack/claude-mem/pull/6584) fix(agent-cost-report): leave claude-mem observer sessions out of agent usage
 - 🟣 **thedotmack/claude-mem** [#6567](https://github.com/thedotmack/claude-mem/pull/6567) fix(sqlite): share a turn's discovery tokens across the observations it stored (#6566)
