@@ -67,8 +67,8 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
 - 🟢 **thedotmack/claude-mem** [#6714](https://github.com/thedotmack/claude-mem/pull/6714) fix(npx-cli): keep a pre-set CLAUDE_CODE_DISABLE_AUTO_MEMORY when uninstalling (#6710)
+- 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
 - 🟣 **thedotmack/claude-mem** [#6584](https://github.com/thedotmack/claude-mem/pull/6584) fix(agent-cost-report): leave claude-mem observer sessions out of agent usage
 - 🟣 **thedotmack/claude-mem** [#6567](https://github.com/thedotmack/claude-mem/pull/6567) fix(sqlite): share a turn's discovery tokens across the observations it stored (#6566)
 - 🟣 **thedotmack/claude-mem** [#6582](https://github.com/thedotmack/claude-mem/pull/6582) fix(agent-cost-report): key Codex rows by the Codex session id
