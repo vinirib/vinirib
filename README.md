@@ -56,23 +56,23 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[json-sKema](https://github.com/erosb/json-sKema)** | JSON Schema Validator for the JVM, implements draft2020-12 | 1 PR merged |
 | **[genoffice](https://github.com/genspark-ai/genoffice)** | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. | 3 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[langchain4j-community](https://github.com/langchain4j/langchain4j-community)** | LangChain4j integrations that are maintained by the community | 1 PR merged |
-| **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 <!-- OSS-PROJECTS:END -->
 
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **atlassian/openapi-request-validator** [#43](https://github.com/atlassian/openapi-request-validator/pull/43) perf: inject only the schema definitions a compiled schema can reach
+- 🟢 **IyadhKhalfallah/clauditor** [#149](https://github.com/IyadhKhalfallah/clauditor/pull/149) fix(deps): clear the npm audit findings that fail the security job
+- 🟢 **IyadhKhalfallah/clauditor** [#153](https://github.com/IyadhKhalfallah/clauditor/pull/153) fix(hooks): deliver SessionStart context through hookSpecificOutput
 - 🟣 **floci-io/floci** [#9648](https://github.com/floci-io/floci/pull/9648) fix(cloudformation): apply StreamEncryption on AWS::Kinesis::Stream
 - 🟣 **thedotmack/claude-mem** [#6714](https://github.com/thedotmack/claude-mem/pull/6714) fix(npx-cli): keep a pre-set CLAUDE_CODE_DISABLE_AUTO_MEMORY when uninstalling (#6710)
 - 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
-- 🟣 **thedotmack/claude-mem** [#6584](https://github.com/thedotmack/claude-mem/pull/6584) fix(agent-cost-report): leave claude-mem observer sessions out of agent usage
-- 🟣 **thedotmack/claude-mem** [#6567](https://github.com/thedotmack/claude-mem/pull/6567) fix(sqlite): share a turn's discovery tokens across the observations it stored (#6566)
-- 🟣 **thedotmack/claude-mem** [#6582](https://github.com/thedotmack/claude-mem/pull/6582) fix(agent-cost-report): key Codex rows by the Codex session id
 <!-- OSS-PRS:END -->
 
 ---
