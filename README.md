@@ -67,8 +67,8 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- ⚪ **spring-cloud/spring-cloud-bus** [#373](https://github.com/spring-cloud/spring-cloud-bus/pull/373) Build the bus Jackson mapper once instead of per message
 - ⚪ **spring-cloud/spring-cloud-bus** [#372](https://github.com/spring-cloud/spring-cloud-bus/pull/372) Do not redeliver a processed event when the ack cannot be sent
+- ⚪ **spring-cloud/spring-cloud-bus** [#373](https://github.com/spring-cloud/spring-cloud-bus/pull/373) Build the bus Jackson mapper once instead of per message
 - 🟢 **swagger-api/swagger-parser** [#2412](https://github.com/swagger-api/swagger-parser/pull/2412) fix: resolve 3.1 refs with path template braces in the fragment (#2159)
 - 🟢 **swagger-api/swagger-parser** [#2411](https://github.com/swagger-api/swagger-parser/pull/2411) chore: build and test on JDK 21 and 25 (#2095)
 - 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
