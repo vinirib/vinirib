@@ -69,12 +69,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **l0ng-ai/openidea** [#10500](https://github.com/l0ng-ai/openidea/pull/10500) fix(vcs): make the clipboard side of Compare with Clipboard editable
 - 🟢 **swagger-api/swagger-core** [#5373](https://github.com/swagger-api/swagger-core/pull/5373) fix: exclude OpenApiServlet from CDI bean discovery on 2.x
 - 🟣 **l0ng-ai/openidea** [#10414](https://github.com/l0ng-ai/openidea/pull/10414) feat(editor): highlight strings after a language= comment in Java and JS/TS
 - 🟢 **lakernote/easy-postman** [#224](https://github.com/lakernote/easy-postman/pull/224) feat: verify the update installer against the release digest
 - 🟣 **l0ng-ai/openidea** [#10277](https://github.com/l0ng-ai/openidea/pull/10277) feat(code-insight): add Show Bytecode for the Java class at the caret
 - 🟣 **l0ng-ai/openidea** [#10272](https://github.com/l0ng-ai/openidea/pull/10272) fix(debugger): name the Java project jdtls imported in debug requests
-- 🟣 **l0ng-ai/openidea** [#10273](https://github.com/l0ng-ai/openidea/pull/10273) feat(code-insight): add Method Hierarchy view
 <!-- OSS-PRS:END -->
 
 ---
