@@ -71,12 +71,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **l0ng-ai/java-analyzer** [#729](https://github.com/l0ng-ai/java-analyzer/pull/729) Offer overrides in anonymous class bodies
+- 🟢 **l0ng-ai/java-analyzer** [#728](https://github.com/l0ng-ai/java-analyzer/pull/728) Complete declaration names from their type
 - 🟢 **l0ng-ai/java-analyzer** [#727](https://github.com/l0ng-ai/java-analyzer/pull/727) Complete the missing standard Javadoc block tags
 - 🟣 **l0ng-ai/openidea** [#10720](https://github.com/l0ng-ai/openidea/pull/10720) feat(editor): language= comments in Python, Go and Rust
 - 🟢 **genspark-ai/genoffice** [#3249](https://github.com/genspark-ai/genoffice/pull/3249) fix(sheets): resize the right column when dragging a header border on an RTL sheet
 - 🟣 **l0ng-ai/openidea** [#10724](https://github.com/l0ng-ai/openidea/pull/10724) fix(run): include Maven provided dependencies in delegated Spring Boot launches
-- 🟢 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
-- 🟢 **l0ng-ai/java-analyzer** [#724](https://github.com/l0ng-ai/java-analyzer/pull/724) Add dialog-driven introduce parameter object requests
 <!-- OSS-PRS:END -->
 
 ---
