@@ -56,6 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | First PRs in review |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 6 PRs merged |
 | **[easy-postman](https://github.com/lakernote/easy-postman)** | An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. | First PRs in review |
@@ -70,12 +71,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
 - 🟢 **l0ng-ai/java-analyzer** [#711](https://github.com/l0ng-ai/java-analyzer/pull/711) Add dialog-driven invert boolean requests
 - 🟣 **l0ng-ai/openidea** [#10500](https://github.com/l0ng-ai/openidea/pull/10500) fix(vcs): make the clipboard side of Compare with Clipboard editable
 - 🟢 **swagger-api/swagger-core** [#5373](https://github.com/swagger-api/swagger-core/pull/5373) fix: exclude OpenApiServlet from CDI bean discovery on 2.x
 - 🟣 **l0ng-ai/openidea** [#10414](https://github.com/l0ng-ai/openidea/pull/10414) feat(editor): highlight strings after a language= comment in Java and JS/TS
 - 🟢 **lakernote/easy-postman** [#224](https://github.com/lakernote/easy-postman/pull/224) feat: verify the update installer against the release digest
-- 🟣 **l0ng-ai/openidea** [#10277](https://github.com/l0ng-ai/openidea/pull/10277) feat(code-insight): add Show Bytecode for the Java class at the caret
 <!-- OSS-PRS:END -->
 
 ---
