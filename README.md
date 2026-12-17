@@ -71,8 +71,8 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **l0ng-ai/java-analyzer** [#744](https://github.com/l0ng-ai/java-analyzer/pull/744) Offer static members of unimported classes in completion and as an import quick fix
 - 🟢 **l0ng-ai/java-analyzer** [#743](https://github.com/l0ng-ai/java-analyzer/pull/743) Offer two-hop member chains of the expected type after a receiver
+- 🟢 **l0ng-ai/java-analyzer** [#744](https://github.com/l0ng-ai/java-analyzer/pull/744) Offer static members of unimported classes in completion and as an import quick fix
 - 🟢 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
 - 🟣 **l0ng-ai/java-analyzer** [#724](https://github.com/l0ng-ai/java-analyzer/pull/724) Add dialog-driven introduce parameter object requests
 - 🟣 **l0ng-ai/java-analyzer** [#728](https://github.com/l0ng-ai/java-analyzer/pull/728) Complete declaration names from their type
