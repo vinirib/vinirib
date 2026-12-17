@@ -56,8 +56,8 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 9 PRs merged |
 | **[rustwright](https://github.com/Skyvern-AI/rustwright)** | Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha) | First PRs in review |
+| **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 11 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 8 PRs merged |
 | **[genoffice](https://github.com/genspark-ai/genoffice)** | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. | 4 PRs merged |
 | **[easy-postman](https://github.com/lakernote/easy-postman)** | An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. | 1 PR merged |
@@ -72,9 +72,9 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **l0ng-ai/java-analyzer** [#744](https://github.com/l0ng-ai/java-analyzer/pull/744) Offer static members of unimported classes in completion and as an import quick fix
-- 🟢 **Skyvern-AI/rustwright** [#328](https://github.com/Skyvern-AI/rustwright/pull/328) feat(node): add page and context routing, 0 commands with no route, 1 per routed request
-- 🟢 **l0ng-ai/java-analyzer** [#743](https://github.com/l0ng-ai/java-analyzer/pull/743) Offer two-hop member chains of the expected type after a receiver
+- 🟢 **Skyvern-AI/rustwright** [#328](https://github.com/Skyvern-AI/rustwright/pull/328) feat(node): add page and context routing with fulfill, continue, abort and fallback
+- 🟣 **l0ng-ai/java-analyzer** [#743](https://github.com/l0ng-ai/java-analyzer/pull/743) Offer two-hop member chains of the expected type after a receiver
+- 🟣 **l0ng-ai/java-analyzer** [#744](https://github.com/l0ng-ai/java-analyzer/pull/744) Offer static members of unimported classes in completion and as an import quick fix
 - 🟢 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
 - 🟣 **l0ng-ai/java-analyzer** [#724](https://github.com/l0ng-ai/java-analyzer/pull/724) Add dialog-driven introduce parameter object requests
 - 🟣 **l0ng-ai/java-analyzer** [#728](https://github.com/l0ng-ai/java-analyzer/pull/728) Complete declaration names from their type
