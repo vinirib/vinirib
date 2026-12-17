@@ -72,8 +72,8 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **l0ng-ai/java-analyzer** [#749](https://github.com/l0ng-ai/java-analyzer/pull/749) Offer member chains of the expected type at expression position
 - 🟢 **l0ng-ai/java-analyzer** [#748](https://github.com/l0ng-ai/java-analyzer/pull/748) Complete class literals of the expected Class type
+- 🟢 **l0ng-ai/java-analyzer** [#749](https://github.com/l0ng-ai/java-analyzer/pull/749) Offer member chains of the expected type at expression position
 - 🟢 **l0ng-ai/java-analyzer** [#747](https://github.com/l0ng-ai/java-analyzer/pull/747) Complete anonymous classes of the expected interface or abstract class
 - 🟢 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
 - 🟢 **Skyvern-AI/rustwright** [#328](https://github.com/Skyvern-AI/rustwright/pull/328) feat(node): add page and context routing with fulfill, continue, abort and fallback
