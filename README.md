@@ -71,12 +71,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **l0ng-ai/java-analyzer** [#743](https://github.com/l0ng-ai/java-analyzer/pull/743) Offer two-hop member chains of the expected type after a receiver
+- 🟢 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
 - 🟣 **l0ng-ai/java-analyzer** [#724](https://github.com/l0ng-ai/java-analyzer/pull/724) Add dialog-driven introduce parameter object requests
 - 🟣 **l0ng-ai/java-analyzer** [#728](https://github.com/l0ng-ai/java-analyzer/pull/728) Complete declaration names from their type
 - 🟣 **l0ng-ai/java-analyzer** [#735](https://github.com/l0ng-ai/java-analyzer/pull/735) Complete static members of an unimported type qualifier
 - 🟣 **l0ng-ai/java-analyzer** [#734](https://github.com/l0ng-ai/java-analyzer/pull/734) Offer lambda completions for functional interface parameters of overloaded calls
-- 🟣 **l0ng-ai/java-analyzer** [#732](https://github.com/l0ng-ai/java-analyzer/pull/732) Complete static factory methods of the expected type
-- 🟣 **l0ng-ai/java-analyzer** [#729](https://github.com/l0ng-ai/java-analyzer/pull/729) Offer overrides in anonymous class bodies
 <!-- OSS-PRS:END -->
 
 ---
