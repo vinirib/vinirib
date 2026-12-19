@@ -13,7 +13,7 @@
   <a href="https://vinirib.github.io"><img src="https://img.shields.io/badge/Website-vinirib.github.io-4F46E5?style=for-the-badge&logo=astro&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/viniciusribeirosp/"><img src="https://img.shields.io/badge/LinkedIn-viniciusribeirosp-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:viniciusribeirosp@gmail.com"><img src="https://img.shields.io/badge/Email-get%20in%20touch-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/vinirib?tab=followers"><img src="https://img.shields.io/badge/Follow-31-4F46E5?style=for-the-badge&logo=github" alt="Follow @vinirib"/></a>
+  <a href="https://github.com/vinirib?tab=followers"><img src="https://img.shields.io/badge/Follow-30-4F46E5?style=for-the-badge&logo=github" alt="Follow @vinirib"/></a>
   <img src="https://komarev.com/ghpvc/?username=vinirib&style=for-the-badge&color=4F46E5&label=Profile+views" alt="Profile views"/>
 </p>
 
@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Turn-by-turn navigation for Android that follows the exact route you drew on a map. | 7 PRs merged |
+| **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Turn-by-turn navigation for Android that follows the exact route you drew on a map. | 15 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 9 PRs merged |
@@ -73,12 +73,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway-android** [#16](https://github.com/drawnway/drawnway-android/pull/16) ci: build and test every pull request
-- 🟢 **drawnway/drawnway-android** [#17](https://github.com/drawnway/drawnway-android/pull/17) fix(navigation): thread safety in route calculation and location
-- 🟣 **drawnway/drawnway-android** [#15](https://github.com/drawnway/drawnway-android/pull/15) build: give the Gradle daemon a 4 GB heap
-- 🟣 **drawnway/drawnway-android** [#14](https://github.com/drawnway/drawnway-android/pull/14) ci: start releases at 0.1.0
-- 🟣 **drawnway/drawnway-android** [#10](https://github.com/drawnway/drawnway-android/pull/10) ci: generate the changelog and release notes from pull request titles
-- 🟣 **drawnway/drawnway-android** [#12](https://github.com/drawnway/drawnway-android/pull/12) build: upgrade Gradle to 8.14.9 and Kotlin to 2.5.0
+- 🟣 **drawnway/drawnway-android** [#20](https://github.com/drawnway/drawnway-android/pull/20) fix(security): upgrade or remove vulnerable dependencies
+- 🟣 **drawnway/drawnway-android** [#22](https://github.com/drawnway/drawnway-android/pull/22) fix(navigation): apply GPX-follow mode only when the track is the route
+- 🟣 **drawnway/drawnway-android** [#21](https://github.com/drawnway/drawnway-android/pull/21) docs: update build requirements and status to the current toolchain
+- 🟣 **drawnway/drawnway-android** [#18](https://github.com/drawnway/drawnway-android/pull/18) fix(navigation): never reroute away from an imported GPX line
+- 🟣 **drawnway/drawnway-android** [#19](https://github.com/drawnway/drawnway-android/pull/19) build: move to Gradle 9.9.4, AGP 9.5.3 and JDK 25
+- 🟣 **drawnway/drawnway-android** [#11](https://github.com/drawnway/drawnway-android/pull/11) fix: thread safety in voice prompts and waypoint updates
 <!-- OSS-PRS:END -->
 
 ---
