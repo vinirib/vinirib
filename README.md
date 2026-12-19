@@ -56,6 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Turn-by-turn navigation for Android that follows the exact route you drew on a map. | 7 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 9 PRs merged |
@@ -72,12 +73,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **atlassian/openapi-request-validator** [#43](https://github.com/atlassian/openapi-request-validator/pull/43) perf: inject only the schema definitions a compiled schema can reach
-- 🟣 **l0ng-ai/java-analyzer** [#749](https://github.com/l0ng-ai/java-analyzer/pull/749) Offer member chains of the expected type at expression position
-- 🟣 **l0ng-ai/java-analyzer** [#747](https://github.com/l0ng-ai/java-analyzer/pull/747) Complete anonymous classes of the expected interface or abstract class
-- 🟣 **l0ng-ai/java-analyzer** [#748](https://github.com/l0ng-ai/java-analyzer/pull/748) Complete class literals of the expected Class type
-- 🟣 **l0ng-ai/openidea** [#10731](https://github.com/l0ng-ai/openidea/pull/10731) ci: run the PR check and the closed-PR canceller without pull_request_target
-- 🟢 **Skyvern-AI/rustwright** [#328](https://github.com/Skyvern-AI/rustwright/pull/328) feat(node): add page and context routing with fulfill, continue, abort and fallback
+- 🟢 **drawnway/drawnway-android** [#16](https://github.com/drawnway/drawnway-android/pull/16) ci: build and test every pull request
+- 🟢 **drawnway/drawnway-android** [#17](https://github.com/drawnway/drawnway-android/pull/17) fix(navigation): thread safety in route calculation and location
+- 🟣 **drawnway/drawnway-android** [#15](https://github.com/drawnway/drawnway-android/pull/15) build: give the Gradle daemon a 4 GB heap
+- 🟣 **drawnway/drawnway-android** [#14](https://github.com/drawnway/drawnway-android/pull/14) ci: start releases at 0.1.0
+- 🟣 **drawnway/drawnway-android** [#10](https://github.com/drawnway/drawnway-android/pull/10) ci: generate the changelog and release notes from pull request titles
+- 🟣 **drawnway/drawnway-android** [#12](https://github.com/drawnway/drawnway-android/pull/12) build: upgrade Gradle to 8.14.9 and Kotlin to 2.5.0
 <!-- OSS-PRS:END -->
 
 ---
