@@ -57,6 +57,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
 | **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 4 PRs merged |
+| **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Archived. First Drawnway app (OsmAnd fork). Development continues in drawnway/drawnway. | 16 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
@@ -67,7 +68,6 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[json-sKema](https://github.com/erosb/json-sKema)** | JSON Schema Validator for the JVM, implements draft2020-12 | 1 PR merged |
-| **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[langchain4j-community](https://github.com/langchain4j/langchain4j-community)** | LangChain4j integrations that are maintained by the community | 1 PR merged |
 <!-- OSS-PROJECTS:END -->
 
@@ -75,11 +75,11 @@ I build backend systems that other systems depend on. I care about clean API con
 
 <!-- OSS-PRS:START -->
 - 🟢 **drawnway/drawnway** [#6](https://github.com/drawnway/drawnway/pull/6) feat(android): add settings for language and vehicle marker
+- 🟢 **swagger-api/swagger-parser** [#2410](https://github.com/swagger-api/swagger-parser/pull/2410) fix: resolve external refs nested in array items of external schemas (#2409)
+- 🟢 **jboss-logging/jboss-logmanager** [#602](https://github.com/jboss-logging/jboss-logmanager/pull/602) Allow JSON values without a key inside an array
 - 🟣 **drawnway/drawnway** [#5](https://github.com/drawnway/drawnway/pull/5) feat(android): add the first app around the core
 - 🟣 **drawnway/drawnway** [#3](https://github.com/drawnway/drawnway/pull/3) docs: bring back the project page, release automation and community setup
 - 🟣 **drawnway/drawnway** [#2](https://github.com/drawnway/drawnway/pull/2) chore: keep the design documents out of the repository
-- 🟣 **drawnway/drawnway** [#1](https://github.com/drawnway/drawnway/pull/1) docs: design Drawnway 2, a new app with a Rust navigation core
-- 🟣 **drawnway/drawnway-android** [#23](https://github.com/drawnway/drawnway-android/pull/23) docs: mark the repository as archived
 <!-- OSS-PRS:END -->
 
 ---
