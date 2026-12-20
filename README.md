@@ -56,7 +56,8 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Turn-by-turn navigation for Android that follows the exact route you drew on a map. | 15 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 4 PRs merged |
+| **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Archived. First Drawnway app (OsmAnd fork). Development continues in drawnway/drawnway. | 16 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 9 PRs merged |
@@ -73,12 +74,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟣 **drawnway/drawnway-android** [#20](https://github.com/drawnway/drawnway-android/pull/20) fix(security): upgrade or remove vulnerable dependencies
-- 🟣 **drawnway/drawnway-android** [#22](https://github.com/drawnway/drawnway-android/pull/22) fix(navigation): apply GPX-follow mode only when the track is the route
-- 🟣 **drawnway/drawnway-android** [#21](https://github.com/drawnway/drawnway-android/pull/21) docs: update build requirements and status to the current toolchain
-- 🟣 **drawnway/drawnway-android** [#18](https://github.com/drawnway/drawnway-android/pull/18) fix(navigation): never reroute away from an imported GPX line
-- 🟣 **drawnway/drawnway-android** [#19](https://github.com/drawnway/drawnway-android/pull/19) build: move to Gradle 9.9.4, AGP 9.5.3 and JDK 25
-- 🟣 **drawnway/drawnway-android** [#11](https://github.com/drawnway/drawnway-android/pull/11) fix: thread safety in voice prompts and waypoint updates
+- 🟢 **drawnway/drawnway** [#6](https://github.com/drawnway/drawnway/pull/6) feat(android): add settings for language and vehicle marker
+- 🟣 **drawnway/drawnway** [#5](https://github.com/drawnway/drawnway/pull/5) feat(android): add the first app around the core
+- 🟣 **drawnway/drawnway** [#3](https://github.com/drawnway/drawnway/pull/3) docs: bring back the project page, release automation and community setup
+- 🟣 **drawnway/drawnway** [#2](https://github.com/drawnway/drawnway/pull/2) chore: keep the design documents out of the repository
+- 🟣 **drawnway/drawnway** [#1](https://github.com/drawnway/drawnway/pull/1) docs: design Drawnway 2, a new app with a Rust navigation core
+- 🟣 **drawnway/drawnway-android** [#23](https://github.com/drawnway/drawnway-android/pull/23) docs: mark the repository as archived
 <!-- OSS-PRS:END -->
 
 ---
