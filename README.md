@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **drawnway/drawnway** [#8](https://github.com/drawnway/drawnway/pull/8) feat(android): keep navigation running in the background
 - 🟣 **drawnway/drawnway** [#7](https://github.com/drawnway/drawnway/pull/7) fix: apply the full review of the core and the Android app
 - 🟣 **drawnway/drawnway** [#6](https://github.com/drawnway/drawnway/pull/6) feat(android): add settings for language and vehicle, harden the trip
 - 🟢 **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
 - 🟢 **swagger-api/swagger-parser** [#2410](https://github.com/swagger-api/swagger-parser/pull/2410) fix: resolve external refs nested in array items of external schemas (#2409)
 - 🟢 **jboss-logging/jboss-logmanager** [#602](https://github.com/jboss-logging/jboss-logmanager/pull/602) Allow JSON values without a key inside an array
-- 🟣 **drawnway/drawnway** [#5](https://github.com/drawnway/drawnway/pull/5) feat(android): add the first app around the core
 <!-- OSS-PRS:END -->
 
 ---
