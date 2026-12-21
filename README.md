@@ -56,6 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 6 PRs merged |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
@@ -66,7 +67,6 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[rustwright](https://github.com/Skyvern-AI/rustwright)** | Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha) | First PRs in review |
 | **[genoffice](https://github.com/genspark-ai/genoffice)** | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. | 4 PRs merged |
 | **[easy-postman](https://github.com/lakernote/easy-postman)** | An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. | 1 PR merged |
-| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[json-sKema](https://github.com/erosb/json-sKema)** | JSON Schema Validator for the JVM, implements draft2020-12 | 1 PR merged |
 | **[langchain4j-community](https://github.com/langchain4j/langchain4j-community)** | LangChain4j integrations that are maintained by the community | 1 PR merged |
@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
 - 🟢 **drawnway/drawnway** [#8](https://github.com/drawnway/drawnway/pull/8) feat(android): keep navigation running in the background
 - 🟣 **drawnway/drawnway** [#7](https://github.com/drawnway/drawnway/pull/7) fix: apply the full review of the core and the Android app
 - 🟣 **drawnway/drawnway** [#6](https://github.com/drawnway/drawnway/pull/6) feat(android): add settings for language and vehicle, harden the trip
 - 🟢 **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
 - 🟢 **swagger-api/swagger-parser** [#2410](https://github.com/swagger-api/swagger-parser/pull/2410) fix: resolve external refs nested in array items of external schemas (#2409)
-- 🟢 **jboss-logging/jboss-logmanager** [#602](https://github.com/jboss-logging/jboss-logmanager/pull/602) Allow JSON values without a key inside an array
 <!-- OSS-PRS:END -->
 
 ---
