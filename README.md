@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **drawnway/drawnway** [#20](https://github.com/drawnway/drawnway/pull/20) feat: steadier position, nicer vehicles and map, a choice of voice
 - 🟣 **drawnway/drawnway** [#19](https://github.com/drawnway/drawnway/pull/19) feat: small trip window, panel beside the map, keep the way driven, tips and music buttons
 - 🟣 **drawnway/drawnway** [#18](https://github.com/drawnway/drawnway/pull/18) feat: parked car, break suggestion, trip export and what follows the next turn
 - 🟣 **drawnway/drawnway** [#17](https://github.com/drawnway/drawnway/pull/17) feat: guide the driver straight to a place, with home, work and recent places
 - 🟣 **drawnway/drawnway** [#16](https://github.com/drawnway/drawnway/pull/16) feat: places with no address, by coordinates, plus code or map link
 - 🟣 **drawnway/drawnway** [#15](https://github.com/drawnway/drawnway/pull/15) feat: offline maps, first-run terms and tour, theme by daylight
-- 🟣 **drawnway/drawnway** [#14](https://github.com/drawnway/drawnway/pull/14) feat: driving comfort batch: pause, demo drive, trip history, north up, voice download
 <!-- OSS-PRS:END -->
 
 ---
