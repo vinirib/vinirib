@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 8 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 14 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#11](https://github.com/drawnway/drawnway/pull/11) feat: open more route formats and keep imported routes in a library
-- 🟣 **drawnway/drawnway** [#9](https://github.com/drawnway/drawnway/pull/9) feat(android): bundle driving map styles that draw the route offline
-- ⚪ **drawnway/drawnway** [#10](https://github.com/drawnway/drawnway/pull/10) feat(android): explain blocked location and harden the trip service
-- 🟣 **thedotmack/claude-mem** [#7665](https://github.com/thedotmack/claude-mem/pull/7665) docs: mention in the README that claude-mem updates itself
-- 🟣 **drawnway/drawnway** [#8](https://github.com/drawnway/drawnway/pull/8) feat(android): keep navigation running in the background
-- 🟢 **jboss-logging/jboss-logmanager** [#602](https://github.com/jboss-logging/jboss-logmanager/pull/602) Allow JSON values without a key inside an array
+- 🟣 **drawnway/drawnway** [#16](https://github.com/drawnway/drawnway/pull/16) feat: places with no address, by coordinates, plus code or map link
+- 🟣 **drawnway/drawnway** [#15](https://github.com/drawnway/drawnway/pull/15) feat: offline maps, first-run terms and tour, theme by daylight
+- 🟣 **drawnway/drawnway** [#14](https://github.com/drawnway/drawnway/pull/14) feat: driving comfort batch: pause, demo drive, trip history, north up, voice download
+- 🟣 **drawnway/drawnway** [#13](https://github.com/drawnway/drawnway/pull/13) feat: driving panel with speed and arrival, speed warning, backup and trip resume
+- 🟣 **drawnway/drawnway** [#12](https://github.com/drawnway/drawnway/pull/12) feat: side menu, units, voice choices, reverse and shared routes
+- 🟣 **drawnway/drawnway** [#11](https://github.com/drawnway/drawnway/pull/11) feat: open more route formats and keep imported routes in a library
 <!-- OSS-PRS:END -->
 
 ---
