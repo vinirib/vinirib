@@ -51,13 +51,13 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[swagger-core](https://github.com/swagger-api/swagger-core)** | Generates OpenAPI definitions from Java and Jakarta REST code | CDI bean discovery fix for OpenApiServlet. 1 PR merged |
 | **[floci](https://github.com/floci-io/floci)** | Free, fast local AWS emulator | CloudFront custom origin and Cognito CloudFormation MFA fixes. 5 PRs merged |
 | **[clauditor](https://github.com/IyadhKhalfallah/clauditor)** | Session and quota tool for Claude Code | Memory crash fix at session start, CI security audit fix |
-| **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory for coding agents | Folder CLAUDE.md, search date bound and Chroma re-embed fixes. 9 PRs merged |
+| **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory for coding agents | Folder CLAUDE.md, search date bound and Chroma re-embed fixes. 10 PRs merged |
 | **[openapi-generator](https://github.com/OpenAPITools/openapi-generator)** | Generates clients and servers from OpenAPI specs | Java/Spring generator fixes. 1 PR merged |
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 9 PRs merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 17 PRs merged |
+| **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 10 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 18 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
@@ -75,9 +75,9 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **l0ng-ai/openidea** [#12249](https://github.com/l0ng-ai/openidea/pull/12249) fix(terminal): measure glyphs where user-installed fonts resolve on macOS
-- 🟢 **thedotmack/claude-mem** [#7684](https://github.com/thedotmack/claude-mem/pull/7684) fix(search): fold case for non-ASCII letters in prompt and substring search (#7682)
-- 🟢 **drawnway/drawnway** [#20](https://github.com/drawnway/drawnway/pull/20) feat: steadier position, nicer vehicles and map, a choice of voice
+- 🟣 **thedotmack/claude-mem** [#7684](https://github.com/thedotmack/claude-mem/pull/7684) fix(search): fold case for non-ASCII letters in prompt and substring search (#7682)
+- 🟣 **l0ng-ai/openidea** [#12249](https://github.com/l0ng-ai/openidea/pull/12249) fix(terminal): measure glyphs where user-installed fonts resolve on macOS
+- 🟣 **drawnway/drawnway** [#20](https://github.com/drawnway/drawnway/pull/20) feat: steadier position, nicer vehicles and map, a choice of voice
 - 🟣 **drawnway/drawnway** [#19](https://github.com/drawnway/drawnway/pull/19) feat: small trip window, panel beside the map, keep the way driven, tips and music buttons
 - 🟣 **drawnway/drawnway** [#18](https://github.com/drawnway/drawnway/pull/18) feat: parked car, break suggestion, trip export and what follows the next turn
 - 🟣 **drawnway/drawnway** [#17](https://github.com/drawnway/drawnway/pull/17) feat: guide the driver straight to a place, with home, work and recent places
