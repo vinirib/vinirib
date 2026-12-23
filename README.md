@@ -56,10 +56,10 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 22 PRs merged |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 1 PR merged |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 22 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 10 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **drawnway/drawnway** [#25](https://github.com/drawnway/drawnway/pull/25) fix: sixteen defects found by a late review of the road data batch
 - 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
 - 🟣 **drawnway/roadside-data** [#1](https://github.com/drawnway/roadside-data/pull/1) feat: speed bumps and level crossings in the tiles
 - ⚪ **drawnway/drawnway** [#10](https://github.com/drawnway/drawnway/pull/10) feat(android): explain blocked location and harden the trip service
 - 🟢 **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
 - 🟣 **drawnway/drawnway** [#24](https://github.com/drawnway/drawnway/pull/24) feat: road signs, route drawing, streets to avoid and driving without a route
-- 🟣 **drawnway/drawnway** [#23](https://github.com/drawnway/drawnway/pull/23) feat(nav): tell and show which way to take at difficult junctions
 <!-- OSS-PRS:END -->
 
 ---
