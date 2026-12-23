@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 20 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 22 PRs merged |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 1 PR merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 10 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#23](https://github.com/drawnway/drawnway/pull/23) feat(nav): tell and show which way to take at difficult junctions
+- 🟣 **drawnway/drawnway** [#24](https://github.com/drawnway/drawnway/pull/24) feat: road signs, route drawing, streets to avoid and driving without a route
+- 🟣 **drawnway/drawnway** [#23](https://github.com/drawnway/drawnway/pull/23) feat(nav): tell and show which way to take at difficult junctions
 - 🟣 **drawnway/drawnway** [#22](https://github.com/drawnway/drawnway/pull/22) feat: motorcycle and scooter routes, speed bump, level crossing and rough surface warnings
 - 🟣 **drawnway/roadside-data** [#1](https://github.com/drawnway/roadside-data/pull/1) feat: speed bumps and level crossings in the tiles
 - 🟣 **drawnway/drawnway** [#20](https://github.com/drawnway/drawnway/pull/20) feat: steadier position, nicer vehicles and map, a choice of voice
 - 🟣 **drawnway/drawnway** [#21](https://github.com/drawnway/drawnway/pull/21) feat: road routes with stops, route check, speed limits and a new look
-- 🟣 **thedotmack/claude-mem** [#7684](https://github.com/thedotmack/claude-mem/pull/7684) fix(search): fold case for non-ASCII letters in prompt and substring search (#7682)
 <!-- OSS-PRS:END -->
 
 ---
