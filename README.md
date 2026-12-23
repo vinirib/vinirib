@@ -56,11 +56,12 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 22 PRs merged |
+| **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 1 PR merged |
+| **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 22 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 10 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
-| **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Archived. First Drawnway app (OsmAnd fork). Development continues in drawnway/drawnway. | 16 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
@@ -68,7 +69,6 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[rustwright](https://github.com/Skyvern-AI/rustwright)** | Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha) | First PRs in review |
 | **[genoffice](https://github.com/genspark-ai/genoffice)** | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. | 4 PRs merged |
 | **[easy-postman](https://github.com/lakernote/easy-postman)** | An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. | 1 PR merged |
-| **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[json-sKema](https://github.com/erosb/json-sKema)** | JSON Schema Validator for the JVM, implements draft2020-12 | 1 PR merged |
 | **[langchain4j-community](https://github.com/langchain4j/langchain4j-community)** | LangChain4j integrations that are maintained by the community | 1 PR merged |
 <!-- OSS-PROJECTS:END -->
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
+- 🟣 **drawnway/roadside-data** [#1](https://github.com/drawnway/roadside-data/pull/1) feat: speed bumps and level crossings in the tiles
+- ⚪ **drawnway/drawnway** [#10](https://github.com/drawnway/drawnway/pull/10) feat(android): explain blocked location and harden the trip service
+- 🟢 **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
 - 🟣 **drawnway/drawnway** [#24](https://github.com/drawnway/drawnway/pull/24) feat: road signs, route drawing, streets to avoid and driving without a route
 - 🟣 **drawnway/drawnway** [#23](https://github.com/drawnway/drawnway/pull/23) feat(nav): tell and show which way to take at difficult junctions
-- 🟣 **drawnway/drawnway** [#22](https://github.com/drawnway/drawnway/pull/22) feat: motorcycle and scooter routes, speed bump, level crossing and rough surface warnings
-- 🟣 **drawnway/roadside-data** [#1](https://github.com/drawnway/roadside-data/pull/1) feat: speed bumps and level crossings in the tiles
-- 🟣 **drawnway/drawnway** [#20](https://github.com/drawnway/drawnway/pull/20) feat: steadier position, nicer vehicles and map, a choice of voice
-- 🟣 **drawnway/drawnway** [#21](https://github.com/drawnway/drawnway/pull/21) feat: road routes with stops, route check, speed limits and a new look
 <!-- OSS-PRS:END -->
 
 ---
