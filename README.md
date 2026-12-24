@@ -56,13 +56,13 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 26 PRs merged |
+| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 29 PRs merged |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 3 PRs merged |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | 10 PRs merged |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
-| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[drawnway-android](https://github.com/drawnway/drawnway-android)** | Archived. First Drawnway app (OsmAnd fork). Development continues in drawnway/drawnway. | 16 PRs merged |
 | **[openapi-request-validator](https://github.com/atlassian/openapi-request-validator)** | A Java library for validating request/responses against a OpenAPI / Swagger specification | First PRs in review |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#29](https://github.com/drawnway/drawnway/pull/29) docs: say in the terms what a downloaded region is
+- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
+- 🟢 **drawnway/drawnway** [#32](https://github.com/drawnway/drawnway/pull/32) fix: guidance with a poor GPS, search by nearness, and closing the app
+- 🟣 **drawnway/drawnway** [#31](https://github.com/drawnway/drawnway/pull/31) test: remove tests that no longer earn their place
+- 🟣 **drawnway/drawnway** [#30](https://github.com/drawnway/drawnway/pull/30) feat: name the accent of each voice and correct the wording of the app
+- 🟣 **drawnway/drawnway** [#29](https://github.com/drawnway/drawnway/pull/29) docs: say in the terms what a downloaded region is
 - 🟣 **drawnway/drawnway** [#28](https://github.com/drawnway/drawnway/pull/28) feat: whole regions on the phone, with routes, search and map
-- 🟣 **drawnway/roadside-data** [#3](https://github.com/drawnway/roadside-data/pull/3) fix(ci): read the daily changes from where the regions say they are
-- 🟣 **drawnway/roadside-data** [#2](https://github.com/drawnway/roadside-data/pull/2) feat: regions to keep whole on a phone, with roads, map and places
-- 🟣 **drawnway/drawnway** [#27](https://github.com/drawnway/drawnway/pull/27) feat: find a place, choose a route by its reason and read hard junctions up close
-- 🟢 **JetBrains/koog** [#2345](https://github.com/JetBrains/koog/pull/2345) fix(agents): forward all tool calls from onToolCalls edges
 <!-- OSS-PRS:END -->
 
 ---
