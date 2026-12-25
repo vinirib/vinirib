@@ -56,9 +56,9 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 36 PRs merged |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 10 PRs merged |
-| **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 10 PRs merged |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
 - 🟣 **drawnway/drawnway** [#38](https://github.com/drawnway/drawnway/pull/38) feat: the last metres on foot, and what was half done finished
 - 🟣 **drawnway/roadside-data** [#10](https://github.com/drawnway/roadside-data/pull/10) feat: publish driving restrictions by plate, starting with São Paulo
 - 🟣 **drawnway/drawnway** [#37](https://github.com/drawnway/drawnway/pull/37) feat: simpler to use, and what the trip costs
 - 🟣 **drawnway/drawnway** [#36](https://github.com/drawnway/drawnway/pull/36) feat: a guide for every feature, all of Brazil offline, and the charge followed on the way
 - 🟣 **drawnway/roadside-data** [#9](https://github.com/drawnway/roadside-data/pull/9) fix: the list of regions starts from the last release, not from the page
-- 🟣 **drawnway/roadside-data** [#8](https://github.com/drawnway/roadside-data/pull/8) fix: the daily build tries again when the update server is not reached
 <!-- OSS-PRS:END -->
 
 ---
