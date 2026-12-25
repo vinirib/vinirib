@@ -56,8 +56,8 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 32 PRs merged |
-| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 4 PRs merged |
+| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 10 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 35 PRs merged |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#35](https://github.com/drawnway/drawnway/pull/35) build(android): check every library against a recorded hash
-- 🟣 **drawnway/roadside-data** [#4](https://github.com/drawnway/roadside-data/pull/4) fix(ci): pin every file the builds download and check pull requests
-- 🟣 **drawnway/drawnway** [#34](https://github.com/drawnway/drawnway/pull/34) feat: finer control of your route, tolls ahead, electric range and voice commands
-- 🟣 **drawnway/drawnway** [#33](https://github.com/drawnway/drawnway/pull/33) feat: route planner, recorded drives, the car screen and more road awareness
-- 🟣 **drawnway/drawnway** [#32](https://github.com/drawnway/drawnway/pull/32) fix: poor GPS, search by nearness, looking ahead on the map, and closing the app
-- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
+- 🟣 **drawnway/roadside-data** [#10](https://github.com/drawnway/roadside-data/pull/10) feat: publish driving restrictions by plate, starting with São Paulo
+- 🟣 **drawnway/drawnway** [#37](https://github.com/drawnway/drawnway/pull/37) feat: simpler to use, and what the trip costs
+- 🟣 **drawnway/drawnway** [#36](https://github.com/drawnway/drawnway/pull/36) feat: a guide for every feature, all of Brazil offline, and the charge followed on the way
+- 🟣 **drawnway/roadside-data** [#9](https://github.com/drawnway/roadside-data/pull/9) fix: the list of regions starts from the last release, not from the page
+- 🟣 **drawnway/roadside-data** [#8](https://github.com/drawnway/roadside-data/pull/8) fix: the daily build tries again when the update server is not reached
+- 🟣 **drawnway/roadside-data** [#7](https://github.com/drawnway/roadside-data/pull/7) fix: the border of Paraná, which its extract lacks a piece of
 <!-- OSS-PRS:END -->
 
 ---
