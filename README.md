@@ -56,9 +56,9 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 36 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 38 PRs merged |
+| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 13 PRs merged |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
-| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 10 PRs merged |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[valhalla](https://github.com/valhalla/valhalla)** | Open Source Routing Engine for OpenStreetMap | First PRs in review |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 10 PRs merged |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#39](https://github.com/drawnway/drawnway/pull/39) feat: weather, closed streets and parking known before the trip
-- 🟢 **josipmusa/idempotency4j** [#197](https://github.com/josipmusa/idempotency4j/pull/197) Build Redis store failure descriptions only when a call fails
-- 🟢 **zulip/zulip** [#41036](https://github.com/zulip/zulip/pull/41036) openapi: Fix the case of the basicAuth security scheme.
-- 🟣 **drawnway/drawnway** [#38](https://github.com/drawnway/drawnway/pull/38) feat: the last metres on foot, and what was half done finished
-- 🟣 **drawnway/roadside-data** [#10](https://github.com/drawnway/roadside-data/pull/10) feat: publish driving restrictions by plate, starting with São Paulo
-- 🟣 **drawnway/drawnway** [#37](https://github.com/drawnway/drawnway/pull/37) feat: simpler to use, and what the trip costs
+- 🟣 **drawnway/drawnway** [#40](https://github.com/drawnway/drawnway/pull/40) feat: official weather warnings, voice notes and signs that say their name
+- 🟣 **drawnway/roadside-data** [#13](https://github.com/drawnway/roadside-data/pull/13) feat: tell what the map knows in each region
+- 🟢 **swagger-api/swagger-parser** [#2410](https://github.com/swagger-api/swagger-parser/pull/2410) fix: resolve external refs nested in array items of external schemas (#2409)
+- 🟣 **drawnway/roadside-data** [#12](https://github.com/drawnway/roadside-data/pull/12) fix: build the regions from the extracts kept while their source is away
+- 🟣 **drawnway/roadside-data** [#11](https://github.com/drawnway/roadside-data/pull/11) feat: roads that know what time it is, so one closed at some hours is gone around
+- 🟣 **drawnway/drawnway** [#39](https://github.com/drawnway/drawnway/pull/39) feat: weather, closed streets and parking known before the trip
 <!-- OSS-PRS:END -->
 
 ---
