@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 44 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 47 PRs merged |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 14 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 11 PRs merged |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟣 **drawnway/drawnway** [#51](https://github.com/drawnway/drawnway/pull/51) chore(deps): keep okhttp on the major version MapLibre uses
+- 🟣 **drawnway/drawnway** [#50](https://github.com/drawnway/drawnway/pull/50) feat(route): more comfortable ways to choose among, and a way to places on closed streets
+- 🟣 **drawnway/drawnway** [#49](https://github.com/drawnway/drawnway/pull/49) fix(app): show the way to go to a saved place
 - 🟣 **drawnway/drawnway** [#46](https://github.com/drawnway/drawnway/pull/46) feat: house numbers in every search, saved places page, Street View and a moving tour
 - 🟣 **drawnway/drawnway** [#45](https://github.com/drawnway/drawnway/pull/45) feat(app): show why this app the first time it opens
 - 🟣 **drawnway/drawnway** [#44](https://github.com/drawnway/drawnway/pull/44) feat(app): home, work and frequent places on the first screen, and one entry per place searched for
-- 🟣 **drawnway/drawnway** [#43](https://github.com/drawnway/drawnway/pull/43) fix: find closed roads on every kind of route
-- 🟣 **drawnway/roadside-data** [#14](https://github.com/drawnway/roadside-data/pull/14) feat: publish the roads that close at some hours
-- 🟣 **drawnway/drawnway** [#42](https://github.com/drawnway/drawnway/pull/42) feat: place notes with a slider, safer backups and a clearer first screen
 <!-- OSS-PRS:END -->
 
 ---
