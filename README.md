@@ -56,9 +56,9 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
+| **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 11 PRs merged |
 | **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 47 PRs merged |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 15 PRs merged |
-| **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 11 PRs merged |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- ⚪ **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
+- 🟣 **l0ng-ai/openidea** [#13992](https://github.com/l0ng-ai/openidea/pull/13992) perf(index): list only the changed folders instead of dropping the snapshot
+- 🟢 **l0ng-ai/openidea** [#14559](https://github.com/l0ng-ai/openidea/pull/14559) fix(index): keep the start-up guard and drop case-renamed folders at warm start
 - 🟢 **drawnway/drawnway** [#53](https://github.com/drawnway/drawnway/pull/53) feat: arrive at the way in, reroute sooner and find house numbers offline
+- ⚪ **valhalla/valhalla** [#6631](https://github.com/valhalla/valhalla/pull/6631) feat(sif): uncontrolled_crossing_penalty costing option
 - 🟣 **drawnway/roadside-data** [#15](https://github.com/drawnway/roadside-data/pull/15) feat: house numbers of Brazil from the 2022 census register
 - 🟣 **drawnway/drawnway** [#51](https://github.com/drawnway/drawnway/pull/51) chore(deps): keep okhttp on the major version MapLibre uses
-- 🟣 **drawnway/drawnway** [#50](https://github.com/drawnway/drawnway/pull/50) feat(route): more comfortable ways to choose among, and a way to places on closed streets
-- 🟣 **drawnway/drawnway** [#49](https://github.com/drawnway/drawnway/pull/49) fix(app): show the way to go to a saved place
 <!-- OSS-PRS:END -->
 
 ---
