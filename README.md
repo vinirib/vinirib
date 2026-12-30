@@ -56,14 +56,14 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 54 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 56 PRs merged |
+| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 15 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 13 PRs merged |
 | **[langchain4j-community](https://github.com/langchain4j/langchain4j-community)** | LangChain4j integrations that are maintained by the community | 1 PR merged |
 | **[json-sKema](https://github.com/erosb/json-sKema)** | JSON Schema Validator for the JVM, implements draft2020-12 | 1 PR merged |
 | **[java-analyzer](https://github.com/l0ng-ai/java-analyzer)** | A Java language server written in Rust. No JVM inside. | 14 PRs merged |
 | **[genoffice](https://github.com/genspark-ai/genoffice)** | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. | 4 PRs merged |
 | **[easy-postman](https://github.com/lakernote/easy-postman)** | An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features. | 1 PR merged |
-| **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 15 PRs merged |
 | **[zulip](https://github.com/zulip/zulip)** | Zulip server and web application. Open-source team chat that helps teams stay productive and focused. | First PRs in review |
 | **[koog](https://github.com/JetBrains/koog)** | Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems | First PRs in review |
 | **[jboss-logmanager](https://github.com/jboss-logging/jboss-logmanager)** | JBoss Log Manager | First PRs in review |
@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#60](https://github.com/drawnway/drawnway/pull/60) refactor(core): move navigation rules from the app to the core
+- 🟢 **drawnway/drawnway** [#62](https://github.com/drawnway/drawnway/pull/62) feat: show, tell of and avoid places that flood in heavy rain
+- 🟢 **drawnway/roadside-data** [#16](https://github.com/drawnway/roadside-data/pull/16) feat: places that flood in heavy rain
+- 🟣 **drawnway/drawnway** [#61](https://github.com/drawnway/drawnway/pull/61) fix: name the charger on the way to one, and read large low emission zones
+- 🟣 **drawnway/drawnway** [#60](https://github.com/drawnway/drawnway/pull/60) refactor(core): move navigation rules from the app to the core
 - 🟣 **drawnway/drawnway** [#58](https://github.com/drawnway/drawnway/pull/58) feat: usual route first, rain by voice, automatic server backup and every window size
 - 🟣 **drawnway/drawnway** [#59](https://github.com/drawnway/drawnway/pull/59) fix: tell every road alert on every surface, and check the architecture in the build
-- 🟣 **swagger-api/swagger-core** [#5370](https://github.com/swagger-api/swagger-core/pull/5370) fix: exclude OpenApiServlet from CDI bean discovery
-- 🟣 **pact-foundation/pact-jvm** [#1948](https://github.com/pact-foundation/pact-jvm/pull/1948) fix: apply a header matcher to the whole value when a multi-value header was split #1862
-- 🟣 **pact-foundation/pact-jvm** [#1946](https://github.com/pact-foundation/pact-jvm/pull/1946) fix: minArrayLike and minMaxArrayLike with an example object generate the minimum number of examples #1800
 <!-- OSS-PRS:END -->
 
 ---
