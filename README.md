@@ -75,12 +75,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
+- 🟢 **drawnway/drawnway** [#60](https://github.com/drawnway/drawnway/pull/60) refactor(core): move navigation rules from the app to the core
 - 🟣 **drawnway/drawnway** [#58](https://github.com/drawnway/drawnway/pull/58) feat: usual route first, rain by voice, automatic server backup and every window size
 - 🟣 **drawnway/drawnway** [#59](https://github.com/drawnway/drawnway/pull/59) fix: tell every road alert on every surface, and check the architecture in the build
 - 🟣 **swagger-api/swagger-core** [#5370](https://github.com/swagger-api/swagger-core/pull/5370) fix: exclude OpenApiServlet from CDI bean discovery
 - 🟣 **pact-foundation/pact-jvm** [#1948](https://github.com/pact-foundation/pact-jvm/pull/1948) fix: apply a header matcher to the whole value when a multi-value header was split #1862
 - 🟣 **pact-foundation/pact-jvm** [#1946](https://github.com/pact-foundation/pact-jvm/pull/1946) fix: minArrayLike and minMaxArrayLike with an example object generate the minimum number of examples #1800
-- 🟣 **pact-foundation/pact-jvm** [#1947](https://github.com/pact-foundation/pact-jvm/pull/1947) fix: read and write JSON bodies without a charset as UTF-8 #1783
 <!-- OSS-PRS:END -->
 
 ---
