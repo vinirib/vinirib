@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 60 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 64 PRs merged |
 | **[rustinel](https://github.com/Karib0u/rustinel)** | Endpoint detection for Windows, Linux, and macOS. Sigma, YARA, and IOC rules on native telemetry. Written in Rust. No cloud account required. | First PRs in review |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 17 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 13 PRs merged |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#66](https://github.com/drawnway/drawnway/pull/66) feat(ios): open, keep and drive a drawn route
-- 🟢 **floci-io/floci** [#13298](https://github.com/floci-io/floci/pull/13298) fix(s3): find a form upload's bucket in the account of its credential
-- 🟣 **drawnway/drawnway** [#65](https://github.com/drawnway/drawnway/pull/65) feat(ios): drive the core from Swift
-- 🟣 **drawnway/drawnway** [#64](https://github.com/drawnway/drawnway/pull/64) fix: show routes just kept, restore a changed one onto itself, and check a drawn trip
-- 🟢 **Karib0u/rustinel** [#1022](https://github.com/Karib0u/rustinel/pull/1022) test(bench): add replay throughput benchmark
-- 🟣 **drawnway/drawnway** [#63](https://github.com/drawnway/drawnway/pull/63) feat(android): tell of floods with no route and finish what was half done
+- 🟢 **drawnway/drawnway** [#77](https://github.com/drawnway/drawnway/pull/77) fix: keep a recorded drive in many pieces and name an avoided street on the way back
+- 🟢 **drawnway/drawnway** [#76](https://github.com/drawnway/drawnway/pull/76) feat(ios): check, draw and record routes, keep maps, park and trips
+- 🟣 **drawnway/drawnway** [#69](https://github.com/drawnway/drawnway/pull/69) feat(ios): saved places, stops and streets to avoid
+- ⚪ **drawnway/drawnway** [#75](https://github.com/drawnway/drawnway/pull/75) feat(ios): keep the trips driven and the way back to the parked car
+- ⚪ **drawnway/drawnway** [#74](https://github.com/drawnway/drawnway/pull/74) feat(ios): draw a route on the map
+- ⚪ **drawnway/drawnway** [#73](https://github.com/drawnway/drawnway/pull/73) feat(ios): find fuel, chargers, food and parking along the route
 <!-- OSS-PRS:END -->
 
 ---
