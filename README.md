@@ -56,7 +56,7 @@ I build backend systems that other systems depend on. I care about clean API con
 | **[opensearch-java](https://github.com/opensearch-project/opensearch-java)** | The official Java client for OpenSearch | Thread safety fix in JSON deserialization. 1 PR merged |
 | **[pact-jvm](https://github.com/pact-foundation/pact-jvm)** | Consumer-driven contract testing for the JVM | Consumer DSL and JSON charset fixes, issue triage. 4 PRs merged |
 | **[quarkus](https://github.com/quarkusio/quarkus)** | Kubernetes-native Java framework | Cleaner Maven settings warnings in the build. 1 PR merged |
-| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 66 PRs merged |
+| **[drawnway](https://github.com/drawnway/drawnway)** | Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads. | 67 PRs merged |
 | **[rustinel](https://github.com/Karib0u/rustinel)** | Endpoint detection for Windows, Linux, and macOS. Sigma, YARA, and IOC rules on native telemetry. Written in Rust. No cloud account required. | First PRs in review |
 | **[roadside-data](https://github.com/drawnway/roadside-data)** | Speed cameras and traffic lights from OpenStreetMap as small static files, rebuilt every week | 17 PRs merged |
 | **[openidea](https://github.com/l0ng-ai/openidea)** | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. | 13 PRs merged |
@@ -76,12 +76,12 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **drawnway/drawnway** [#78](https://github.com/drawnway/drawnway/pull/78) feat(ios): folders, plans, what is ahead, costs and the electric car
+- 🟢 **drawnway/drawnway** [#79](https://github.com/drawnway/drawnway/pull/79) feat(ios): commands and searches by voice, voice packs and own voices
+- 🟢 **drawnway/drawnway** [#80](https://github.com/drawnway/drawnway/pull/80) feat(ios): backup, the driver's own servers, calendar and widget
+- 🟣 **drawnway/drawnway** [#78](https://github.com/drawnway/drawnway/pull/78) feat(ios): folders, plans, what is ahead, costs and the electric car
 - 🟣 **drawnway/drawnway** [#76](https://github.com/drawnway/drawnway/pull/76) feat(ios): check, draw and record routes, more ways, offline maps, parking, trips and the tour
 - 🟣 **drawnway/drawnway** [#77](https://github.com/drawnway/drawnway/pull/77) fix: keep drives recorded with many gaps, tell every avoided street, and list a station once
 - 🟣 **drawnway/drawnway** [#69](https://github.com/drawnway/drawnway/pull/69) feat(ios): saved places, stops and streets to avoid
-- ⚪ **drawnway/drawnway** [#75](https://github.com/drawnway/drawnway/pull/75) feat(ios): keep the trips driven and the way back to the parked car
-- ⚪ **drawnway/drawnway** [#74](https://github.com/drawnway/drawnway/pull/74) feat(ios): draw a route on the map
 <!-- OSS-PRS:END -->
 
 ---
