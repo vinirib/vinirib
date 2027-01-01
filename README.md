@@ -76,8 +76,8 @@ I build backend systems that other systems depend on. I care about clean API con
 **Latest pull requests**
 
 <!-- OSS-PRS:START -->
-- 🟢 **floci-io/floci** [#13298](https://github.com/floci-io/floci/pull/13298) fix(s3): find a form upload's bucket in the account of its credential
 - 🟢 **drawnway/drawnway** [#66](https://github.com/drawnway/drawnway/pull/66) feat(ios): open, keep and drive a drawn route
+- 🟢 **floci-io/floci** [#13298](https://github.com/floci-io/floci/pull/13298) fix(s3): find a form upload's bucket in the account of its credential
 - 🟣 **drawnway/drawnway** [#65](https://github.com/drawnway/drawnway/pull/65) feat(ios): drive the core from Swift
 - 🟣 **drawnway/drawnway** [#64](https://github.com/drawnway/drawnway/pull/64) fix: show routes just kept, restore a changed one onto itself, and check a drawn trip
 - 🟢 **Karib0u/rustinel** [#1022](https://github.com/Karib0u/rustinel/pull/1022) test(bench): add replay throughput benchmark
